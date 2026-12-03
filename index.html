@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Amazon Clone (HTML + CSS + JS)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--  HEADER: logo, search bar, account links, cart  -->
+    <header>
+        <div class="top">
+            <a class="logo" data-action="home">
+                amazon<small>.com</small>
+            </a>
+
+            <form id="searchForm">
+                <select id="dept"></select>
+                <input id="q" placeholder="Search Amazon...">
+                <button>🔍</button>
+            </form>
+
+            <a class="nav" data-action="orders" data-tab="orders">
+                Returns<br>
+                <b>&amp; Orders</b>
+            </a>
+
+            <a class="nav" data-action="orders" data-tab="wishlist">
+                Hello<br>
+                <b id="wishCount">Lists</b>
+            </a>
+
+            <a class="nav" data-action="cart">
+                🛒 <b id="cartCount">0</b> Cart
+            </a>
+        </div>
+
+        <nav id="subnav"></nav>
+    </header>
+
+    <!--  MAIN: JavaScript fills this area with the current page  -->
+    <main id="app"></main>
+
+    <!--  FOOTER  -->
+    <footer>
+        <a data-action="home">amazon.com</a>
+        · Frontend demo · Cart, wish list and orders are saved in your browser
+    </footer>
+
+    <!-- small popup message -->
+    <div id="toast"></div>
+
+    <!-- data first, then the app that uses it -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
